@@ -1,0 +1,53 @@
+TITRE : Agentic Skills Riddim
+
+[Intro]
+Écoute la vibration de l'Agentic AI Foundation,
+Pour l'IA agentique, une nouvelle dimension.
+
+[Couplet 1]
+Le vingt-deux octobre deux mille vingt-six la base est posée,
+L'AAIF avec dix projets vient de s'annoncer.
+Anthropic, OpenAI et Hugging Face sont là,
+Alibaba apporte OpenSandbox pour le combat.
+Le format Agent Skills est un paquet structuré,
+Avec un fichier SKILL.md obligatoire pour l'agent guidé.
+Le répertoire doit porter le nom du champ name,
+Pour que la compétence s'active et entre dans le game.
+
+[Refrain]
+Agent Skills, pour l'intelligence en mouvement,
+Standardiser l'infrastructure, c'est le mouvement.
+Entre performance et sécurité, garde l'équilibre,
+Pour que l'écosystème agentique reste libre.
+
+[Couplet 2]
+SkillsBench mesure l'efficacité avec précision,
+Le taux de réussite passe de trente-trois virgule neuf à cinquante virgule cinq pour cent en action.
+Mais attention au risque, l'étude ToxicSkills l'a dit,
+Treize virgule quatre pour cent ont des problèmes critiques ici.
+La campagne ClawHavoc a inondé ClawHub en janvier deux mille vingt-six,
+Trois cent quarante et un compétences malveillantes, quel triste mix.
+L'OWASP Agentic Skills Top dix documente les dangers,
+Contre le prompt injection et les attaques de l'étranger.
+
+[Refrain]
+Agent Skills, pour l'intelligence en mouvement,
+Standardiser l'infrastructure, c'est le mouvement.
+Entre performance et sécurité, garde l'équilibre,
+Pour que l'écosystème agentique reste libre.
+
+[Pont]
+Ne confonds pas le MCP et les Agent Skills,
+L'un donne les outils, l'autre orchestre les fils.
+Utilise des sandboxes et des éditeurs vérifiés,
+Pour que tes données privées ne soient pas dérobées.
+
+[Refrain final]
+Agent Skills, pour l'intelligence en mouvement,
+Standardiser l'infrastructure, c'est le mouvement.
+Entre performance et sécurité, garde l'équilibre,
+Pour que l'écosystème agentique reste libre.
+
+[Outro]
+Gouvernance neutre et standards partagés,
+L'IA agentique est enfin lancée.
