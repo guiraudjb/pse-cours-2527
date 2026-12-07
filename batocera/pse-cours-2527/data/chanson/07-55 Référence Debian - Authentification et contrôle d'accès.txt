@@ -1,0 +1,53 @@
+TITRE : Debian Security Riddim
+
+[Intro]
+Écoute le rythme de la sécurité sous Debian,
+Pour protéger ton système et ton plan.
+
+[Couplet 1]
+Dans passwd les comptes sont bien aseptisés,
+Mais dans shadow les mots de passe sont protégés.
+Le groupe root possède les droits de lecture,
+Pour éviter toute intrusion et toute ruse.
+Le fichier shadow est restreint pour la sécurité,
+Avec root et le groupe shadow en priorité.
+Les dates sont en jours depuis l'an soixante-dix,
+Pour que la gestion des comptes soit sans un seul vice.
+
+[Refrain]
+PAM et NSS pour la gestion,
+TLS et SSH pour la protection.
+Contrôle l'accès et garde la clé,
+Sous Debian, tout est bien réglé.
+
+[Couplet 2]
+Utilise sudo pour les droits limités,
+Et PolicyKit pour les droits globaux bien dictés.
+Avec les ACL, les permissions sont étendues,
+Un signe plus dans ls -la montre qu'elles sont vues.
+Le LSM permet d'imbriquer les contrôles du noyau,
+Pendant que les cgroups isolent les processus en étau.
+Depuis Debian onze Bullseye, c'est la hiérarchie,
+Pour que les ressources soient sous contrôle et sans souci.
+
+[Refrain]
+PAM et NSS pour la gestion,
+TLS et SSH pour la protection.
+Contrôle l'accès et garde la clé,
+Sous Debian, tout est bien réglé.
+
+[Pont]
+Fail2ban bannit les adresses qui font des erreurs,
+Knockd fait du tocage pour chasser les voleurs.
+Verrouille le BIOS et ton disque dur aussi,
+Pour que l'attaquant ne puisse jamais s'enfuir ici.
+
+[Refrain final]
+PAM et NSS pour la gestion,
+TLS et SSH pour la protection.
+Contrôle l'accès et garde la clé,
+Sous Debian, tout est bien réglé.
+
+[Outro]
+Reste vigilant sur la configuration,
+Pour une authentification sans complication.

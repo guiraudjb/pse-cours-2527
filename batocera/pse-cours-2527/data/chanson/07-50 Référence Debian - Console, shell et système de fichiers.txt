@@ -1,0 +1,53 @@
+TITRE : Debian Roots Riddim
+
+[Intro]
+Écoute la vibration de l'univers UNIX,
+Debian nous guide vers le savoir sans reflux.
+
+[Couplet 1]
+L'apprentissage est une langue qu'il faut pratiquer,
+Le système est multi-utilisateurs et multi-tâches pour briller.
+Si le GUI est absent, le mode caractères va apparaître,
+Nom et mot de passe sensibles à la casse pour ne pas s'égarer.
+Avec la touche SUPER sous GNOME tu peux tout chercher,
+Ou Alt de gauche avec F un à F six pour basculer.
+Ctrl-Alt-F trois te mène à la console trois,
+Alt-F deux te ramène au bureau sous ton toit.
+
+[Refrain]
+Respecte la hiérarchie du système de fichiers,
+Gère tes privilèges pour rester serein et sain.
+De l'inode au root, tout est dans la structure,
+Debian GNU/Linux est la puissance pure.
+
+[Couplet 2]
+Le compte root est un superutilisateur puissant,
+Il peut tout lire ou effacer d'un geste exigeant.
+Utilise sudo pour penguin avec son propre mot de passe,
+Mais pour les multi-utilisateurs la sécurité ne passe pas.
+Le répertoire racine est le slash et non le dossier root,
+L'arborescence est ancrée et ne peut être en déroute.
+Le groupe dialout accède aux ports série sans détour,
+Et le groupe sudo commande avec un immense pouvoir.
+
+[Refrain]
+Respecte la hiérarchie du système de fichiers,
+Gère tes privilèges pour rester serein et sain.
+De l'inode au root, tout est dans la structure,
+Debian GNU/Linux est la puissance pure.
+
+[Pont]
+Le ctime n'est pas la date de création du fichier,
+C'est le changement d'état qu'il faut bien employer.
+Le tmpfs garde les données en mémoire virtuelle,
+Pour un arrêt sécurisé, shutdown est essentiel.
+
+[Refrain final]
+Respecte la hiérarchie du système de fichiers,
+Gère tes privilèges pour rester serein et sain.
+De l'inode au root, tout est dans la structure,
+Debian GNU/Linux est la puissance pure.
+
+[Outro]
+Midnight Commander pour naviguer dans le texte,
+La connaissance de Debian est le plus beau des prétextes.

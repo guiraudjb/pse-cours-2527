@@ -1,0 +1,53 @@
+TITRE : Debian Management Riddim
+
+[Intro]
+Écoute le rythme de l'archive Debian,
+Gestion des paquets, pour un système serein.
+
+[Couplet 1]
+L'association de volontaires construit l'archive,
+Pour que chaque paquet binaire soit bien vive.
+APT est l'outil actuel pour tout gérer,
+Via HTTP ou FTP, on peut tout télécharger.
+Le fichier sources.list définit la direction,
+Pour l'architecture amd64, quelle précision.
+Soixante-dix-huit mille soixante-douze paquets,
+Sont disponibles pour nous, pour un système parfait.
+
+[Refrain]
+APT, dpkg et aptitude en harmonie,
+Gérer les dépendances, c'est toute la vie.
+Respecte la section main, reste dans la liberté,
+Pour une Debian stable et une grande sécurité.
+
+[Couplet 2]
+Debconf facilite l'installation initiale,
+Pendant que dpkg gère le bas niveau matériel.
+Aptitude est flexible avec son mode plein écran,
+Pour des recherches avancées, c'est le plus grand.
+La section main est libre, c'est le contrat social,
+Les autres sections sont un risque pas idéal.
+Moins de deux pour cent sont en non-free ou contrib,
+Garde ton système sain, ne fais pas de mauvais job.
+
+[Refrain]
+APT, dpkg et aptitude en harmonie,
+Gérer les dépendances, c'est toute la vie.
+Respecte la section main, reste dans la liberté,
+Pour une Debian stable et une grande sécurité.
+
+[Pont]
+Ne mélange pas les suites, ne casse pas l'ABI,
+Évite le mélange Ubuntu, c'est un grand défi.
+N'utilise jamais force-all avec la commande dpkg,
+Sinon ton système devient un triste épilogue.
+
+[Refrain final]
+APT, dpkg et aptitude en harmonie,
+Gérer les dépendances, c'est toute la vie.
+Respecte la section main, reste dans la liberté,
+Pour une Debian stable et une grande sécurité.
+
+[Outro]
+Consulte le BTS pour chaque bogue rencontré,
+La gestion des paquets, c'est la clé pour avancer.

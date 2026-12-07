@@ -1,0 +1,53 @@
+TITRE : Trixie Vibration Riddim
+
+[Intro]
+Prépare ton système pour la nouvelle ère
+Debian Trixie arrive, écoute la lumière
+
+[Couplet 1]
+Vérifie tes sources et ton fichier sources-list
+Remplace le terme stable pour ne pas être sur la liste
+Fais un apt full-upgrade sur ton Bookworm actuel
+Pour que la mise à niveau soit vraiment essentielle
+Nettoie tes fichiers dans le dossier etc
+Supprime les vieux dpkg-old pour être correct
+Ta partition boot doit faire sept cent soixante-huit Mo
+Avec trois cents Mo de libre pour un système beau
+
+[Refrain]
+Trixie arrive, prépare ta migration
+Vérifie tes clés et ta configuration
+Trixie arrive, respecte les instructions
+Pour éviter la panne et la frustration
+
+[Couplet 2]
+L'architecture i386 n'est plus une architecture normale
+Elle demande du SSE2 sur du amd64 terminal
+Le répertoire tmp est désormais en tmpfs
+Cinquante pour cent de la mémoire, attention au stress
+OpenSSH n'aime plus les clés DSA
+Génère une ED25519 pour que ça marche là
+Pour le chiffrement installe systemd-cryptsetup
+Et change tes réglages dm-crypt pour être au top
+
+[Refrain]
+Trixie arrive, prépare ta migration
+Vérifie tes clés et ta configuration
+Trixie arrive, respecte les instructions
+Pour éviter la panne et la frustration
+
+[Pont]
+Samba a séparé son AD-DC du paquet
+OpenLDAP utilise OpenSSL pour être parfait
+Si tu es sur armel c'est la dernière fois
+Migre tes données pour garder la joie
+
+[Refrain final]
+Trixie arrive, prépare ta migration
+Vérifie tes clés et ta configuration
+Trixie arrive, respecte les instructions
+Pour éviter la panne et la frustration
+
+[Outro]
+Utilise le BTS si tu trouves un bogue
+Debian Trixie, c'est le nouveau prologue

@@ -1,0 +1,53 @@
+TITRE : Debian Trixie Riddim
+
+[Intro]
+Prépare ton support, l'installation commence
+Debian treize Trixie, dans la danse.
+
+[Couplet 1]
+Télécharge l'image ISO sur un miroir
+Vérifie le SHA deux cent cinquante-six pour ne pas avoir de noir
+Copie sur le disque complet comme le dev sdb
+Pas de partition, pas d'unetbootin, c'est la règle de la clé
+Si tu veux du réseau, utilise le protocole TFTP
+Avec le DHCP ou le BOOTP pour l'adresse IP
+Le PXE permet l'amorçage par le matériel
+Et le serveur tftpd-hpa fait le travail essentiel.
+
+[Refrain]
+Installer Debian, c'est la liberté
+Avec le bon support et la sécurité
+De l'image ISO au noyau Linux
+Le guide est là, pour éviter les trucs.
+
+[Couplet 2]
+L'installateur graphique demande huit cent dix Mo
+Sinon l'interface newt ou text prend le contrôle du réseau
+Pour les malvoyants, le thème dark est de mise
+Ou le zoom avec control plus deux pour la précision précise
+Si la vidéo bugue, vga égal normal nomodeset
+Pour éviter l'écran noir et les problèmes de framebuffer
+Si tu as une plage Braille, le mode texte est sélectionné
+Et le programme brltty va tout automatiser.
+
+[Refrain]
+Installer Debian, c'est la liberté
+Avec le bon support et la sécurité
+De l'image ISO au noyau Linux
+Le guide est là, pour éviter les trucs.
+
+[Pont]
+Le mode expert ou rescue pour le dépannage
+Les journaux dans var slash log pour le message
+Envoie tes rapports à submit point bugs point org
+En anglais pour que les développeurs fassent le travail de fond.
+
+[Refrain final]
+Installer Debian, c'est la liberté
+Avec le bon support et la sécurité
+De l'image ISO au noyau Linux
+Le guide est là, pour éviter les trucs.
+
+[Outro]
+Respecte le guide, installe ton système
+Debian Trixie, c'est le bon emblème.

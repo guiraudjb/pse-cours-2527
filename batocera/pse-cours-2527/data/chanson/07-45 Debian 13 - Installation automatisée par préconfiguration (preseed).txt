@@ -1,0 +1,53 @@
+TITRE : Debian Trixie Riddim
+
+[Intro]
+Écoute le rythme de l'automatisation,
+Debian treize Trixie en pleine vibration.
+
+[Couplet 1]
+Le preseed donne des réponses sans aucune saisie,
+Avec le format debconf-set-selections pour la vie.
+La méthode initrd charge tout dès le début,
+Avant la première question, le fichier est venu.
+La méthode file attend que l'image soit chargée,
+Sur la clé USB, dans la racine, elle est rangée.
+Le réseau via network demande un DHCP,
+Pour charger l'URL et ne plus jamais s'arrêter.
+
+[Refrain]
+Préconfiguration, automatisation totale,
+Le fichier preseed rend l'installation idéale.
+Pas de main humaine, juste le bon paramètre,
+Pour installer Debian et devenir un maître.
+
+[Couplet 2]
+Utilise le mode auto pour la priorité critical,
+Pour éviter les questions, c'est vraiment radical.
+Le partitionnement LVM ou le RAID pour la performance,
+Avec l'UUID pour le montage et la cohérence.
+Pour l'EFI, il faut une table GPT bien tracée,
+Et un hachage SHA pour la sécurité assurée.
+Le noyau Linux accepte trente-deux options maximum,
+Sinon la panique arrive et le système devient flou.
+
+[Refrain]
+Préconfiguration, automatisation totale,
+Le fichier preseed rend l'installation idéale.
+Pas de main humaine, juste le bon paramètre,
+Pour installer Debian et devenir un maître.
+
+[Pont]
+Early command pour agir très tôt dans le processus,
+Late command avant la fin, sans aucun stress.
+On peut chaîner les fichiers avec preseed include,
+Pour une configuration complexe et bien distribuée.
+
+[Refrain final]
+Préconfiguration, automatisation totale,
+Le fichier preseed rend l'installation idéale.
+Pas de main humaine, juste le bon paramètre,
+Pour installer Debian et devenir un maître.
+
+[Outro]
+Trixie est prêt, le système est lancé,
+L'automatisation vient de tout commencer.

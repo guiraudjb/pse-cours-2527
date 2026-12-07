@@ -1,0 +1,53 @@
+TITRE : Debian Boot Riddim
+
+[Intro]
+Écoute le rythme de l'initialisation
+Debian s'éveille avec précision
+
+[Couplet 1]
+Comme une fusée à quatre étages qui s'élance
+L'UEFI commence la première danse
+L'ESP stocke les fichiers de démarrage
+Le chargeur GRUB prépare le voyage
+L'image initramfs est en RAM pour le noyau
+Le système de fichiers racine est le premier étau
+Puis le système Debian devient pleinement fonctionnel
+Dans un environnement stable et essentiel
+
+[Refrain]
+De l'UEFI jusqu'au système Debian normal
+Le processus d'amorçage est un cycle vital
+Systemd prend le contrôle avec le PID un
+Pour que le boot se termine sans aucun commun
+
+[Couplet 2]
+Depuis Debian huit Jessie en deux mille quinze
+Systemd est le démon qui prend la maîtrise
+Le programme init est lié à systemd pour l'unité
+Avec des cgroups pour gérer la priorité
+Si le système est cassé ou ne peut plus démarrer
+Utilise un système de secours sur clé USB pour réparer
+Monte la partition sur le point de montage mnt
+Et avec chroot la réparation est bien présente
+
+[Refrain]
+De l'UEFI jusqu'au système Debian normal
+Le processus d'amorçage est un cycle vital
+Systemd prend le contrôle avec le PID un
+Pour que le boot se termine sans aucun commun
+
+[Pont]
+udev découvre le matériel via sysfs
+Modprobe charge les modules sans aucun stress
+Utilise l'UUID pour le fichier fstab
+Pour que le montage soit toujours impeccable
+
+[Refrain final]
+De l'UEFI jusqu'au système Debian normal
+Le processus d'amorçage est un cycle vital
+Systemd prend le contrôle avec le PID un
+Pour que le boot se termine sans aucun commun
+
+[Outro]
+Journalctl et dmesg pour surveiller
+Le système Debian est prêt à travailler

@@ -1,0 +1,53 @@
+TITRE : Debian Trixie Riddim
+
+[Intro]
+Debian treize Trixie, le guide est là
+Pour ton système, on suit chaque pas
+
+[Couplet 1]
+Au démarrage le menu GRUB va s'afficher
+Si le système casse, rescue va t'aider
+Pour les volumes LUKS, la phrase est secrète
+Trois tentatives et la partition est rejetée
+Le MUA écrit, le MTA transporte
+Le MDA distribue sans aucune erreur de porte
+Le protocole SMTP pour le réseau est l'outil
+Le DHCP configure le matériel sans un bruit
+
+[Refrain]
+Debian est stable, respecte les fichiers
+Ne touche pas à /usr, les paquets sont liés
+Utilise apt ou aptitude pour tes logiciels
+Et garde ton système toujours bien protégé
+
+[Couplet 2]
+La documentation est dans /usr/share/doc/
+Avec man ou info, tu trouveras le doc
+Pour l'arrêt du système, évite le bouton reset
+Utilise poweroff pour que tout soit correct
+Dans /etc se cachent les fichiers de configuration
+Et les tâches de cron pour chaque occasion
+Pour le courrier externe, exim4 est le choix
+Avec dpkg-reconfigure, tu seras le roi
+
+[Refrain]
+Debian est stable, respecte les fichiers
+Ne touche pas à /usr, les paquets sont liés
+Utilise apt ou aptitude pour tes logiciels
+Et garde ton système toujours bien protégé
+
+[Pont]
+Si le système est cassé, monte sur /target
+Réinstalle GRUB pour que tout soit parfait
+Le noyau Linux est déjà très complet
+Pas besoin de compiler, c'est un vrai secret
+
+[Refrain final]
+Debian est stable, respecte les fichiers
+Ne touche pas à /usr, les paquets sont liés
+Utilise apt ou aptitude pour tes logiciels
+Et garde ton système toujours bien protégé
+
+[Outro]
+Reportbug pour signaler les erreurs de l'installateur
+Debian Trixie, la force du processeur

@@ -1,0 +1,53 @@
+TITRE : Debian Trixie Riddim
+
+[Intro]
+Écoute le son de la nouvelle version
+Debian treize arrive avec sa vibration
+
+[Couplet 1]
+L'architecture riscv64 est enfin officiellement là
+Pour le matériel soixante-quatre bits on fera le pas
+Sur arm64 la sécurité est une priorité
+Contre les attaques ROP avec la technologie PAC
+Contre les attaques COP et JOP avec le BTI
+Si le matériel supporte ces protections pour la vie
+L'ABI time_t soixante-quatre bits change pour les dates
+Au-delà de deux mille trente-huit on évite les fautes
+
+[Refrain]
+Debian treize Trixie apporte le changement
+Plus de soixante-neuf mille huit cent trente paquets en mouvement
+Soixante-trois pour cent des logiciels ont été mis à jour
+C'est la révolution pour les utilisateurs de toujours
+
+[Couplet 2]
+L'architecture i386 reste pour les logiciels anciens
+Elle ne participe pas à la transition des nouveaux liens
+Pour armel et armhf l'ABI change sans soname
+Recompile les paquets pour éviter la perte de données
+Le noyau Linux passe de la série six virgule un à six virgule douze
+Avec HTTP Boot via UEFI et U-Boot on est à l'aise
+Curl et libcurl supportent le protocole HTTP trois
+Avec wcurl le téléchargement devient un vrai plaisir
+
+[Refrain]
+Debian treize Trixie apporte le changement
+Plus de soixante-neuf mille huit cent trente paquets en mouvement
+Soixante-trois pour cent des logiciels ont été mis à jour
+C'est la révolution pour les utilisateurs de toujours
+
+[Pont]
+KDE Plasma six trois avec la pile Qt six
+GNOME quarante-huit et LXQt deux virgule un zéro
+Plus de quatorze mille cent seize nouveaux paquets ici
+C'est la force de Debian pour l'informatique
+
+[Refrain final]
+Debian treize Trixie apporte le changement
+Plus de soixante-neuf mille huit cent trente paquets en mouvement
+Soixante-trois pour cent des logiciels ont été mis à jour
+C'est la révolution pour les utilisateurs de toujours
+
+[Outro]
+Trixie est là pour la liberté du système
+Debian continue de faire vibrer le monde entier

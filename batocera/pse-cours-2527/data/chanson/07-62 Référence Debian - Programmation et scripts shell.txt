@@ -1,0 +1,53 @@
+TITRE : Debian Code Riddim Riddim
+
+[Intro]
+Écoute le rythme du système Debian
+Pour les développeurs, voici le plan
+
+[Couplet 1]
+Pour la portabilité, respecte le standard POSIX
+Évite les bashismes, c'est le code le plus complexe
+Utilise dash pour les tâches simples et rapides
+Python trois pour les projets les plus ambitieux et lucides
+Si le code est lent, passe au C ou au C plus plus
+Installe dans le dossier local pour ne pas faire de surplus
+Ne nomme jamais un fichier test, c'est un interdit
+Car l'interpréteur de commandes s'en souviendra, mon ami
+
+[Refrain]
+Respecte les règles, écris avec sagesse
+Sur Debian, la portabilité est une promesse
+De la compilation à la gestion de paquets
+Code proprement pour un système parfait
+
+[Couplet 2]
+Pour le langage C, installe build-essential
+Utilise snprintf pour éviter l'erreur essentielle
+Avec la bibliothèque libm, calcule la racine carrée
+Grâce à l'option moins m pour ne pas être bloqué
+Bison et Flex créent des analyseurs syntaxiques
+Pour que tes programmes soient vraiment magnifiques
+Meson et Ninja sont plus rapides qu'Autotools
+Depuis deux mille treize, ils sont les nouveaux outils
+
+[Refrain]
+Respecte les règles, écris avec sagesse
+Sur Debian, la portabilité est une promesse
+De la compilation à la gestion de paquets
+Code proprement pour un système parfait
+
+[Pont]
+GDB inspecte le programme pendant son exécution
+Valgrind détecte les fuites de mémoire avec précision
+Pour les paquets, utilise debuild et sbuild
+Respecte la Charte Debian, c'est le seul guide
+
+[Refrain final]
+Respecte les règles, écris avec sagesse
+Sur Debian, la portabilité est une promesse
+De la compilation à la gestion de paquets
+Code proprement pour un système parfait
+
+[Outro]
+Le zéro est vrai en shell, faux en C
+C'est la logique Debian que l'on doit suivre, oui

@@ -1,0 +1,53 @@
+TITRE : Debian Network Riddim
+
+[Intro]
+Écoute la vibration du réseau sous Debian
+Apprends les protocoles pour ton destin
+
+[Couplet 1]
+Le HTTP est pour le web et les contenus distants
+MIME transforme le texte en pièces jointes en attendant
+SMTP livre le courrier sur le port cinq cent quatre-vingt-sept
+IMAP quatre reçoit sur le port neuf cent quatre-vingt-treize en effet
+DNS résout les noms pour trouver l'adresse IP
+SSH est le Secure SHell pour une connexion de qualité
+CUPS est la norme pour l'impression en Debian
+Et l'IPP permet l'impression à distance sans frein
+
+[Refrain]
+Réseau Debian, connecte ton esprit
+Protocoles et services, c'est la vie
+De l'enveloppe au corps, tout est bien codé
+Avec les bons ports, tu vas naviguer
+
+[Couplet 2]
+Chromium est libre et Firefox-esr est stable
+Pour le texte dillo ou lynx sont très agiles
+Le MTA assure la transmission du message
+Le MUA comme Thunderbird gère ton usage
+OAuth deux virgule zéro pour l'authentification
+Le port vingt-cinq est bloqué, évite la frustration
+Utilise le port quatre cent soixante-cinq pour SMTPS
+Ou STARTTLS sur cinq cent quatre-vingt-sept, c'est le succès
+
+[Refrain]
+Réseau Debian, connecte ton esprit
+Protocoles et services, c'est la vie
+De l'enveloppe au corps, tout est bien codé
+Avec les bons ports, tu vas naviguer
+
+[Pont]
+Ouvre un tunnel avec SSH et la redirection
+Utilise screen pour garder ta session en action
+L'authentification par clés est une méthode sûre
+Avec ssh-agent, la sécurité est pure
+
+[Refrain final]
+Réseau Debian, connecte ton esprit
+Protocoles et services, c'est la vie
+De l'enveloppe au corps, tout est bien codé
+Avec les bons ports, tu vas naviguer
+
+[Outro]
+Debian treize Trixie, la connaissance est là
+Reste connecté, ne perds pas le pas

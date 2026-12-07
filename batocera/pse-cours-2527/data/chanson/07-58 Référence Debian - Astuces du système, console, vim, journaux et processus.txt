@@ -1,0 +1,53 @@
+TITRE : Debian System Riddim
+
+[Intro]
+Gestion de Debian, la vibration du système,
+Apprends les commandes pour éviter le dilemme.
+
+[Couplet 1]
+Le PID identifie un programme en cours,
+Le PPID cherche le parent sans aucun détour.
+Utilise screen avec la touche contrôle Alt-SysRq,
+Pour que tes processus ne s'envolent pas dans le flux.
+Avec l'outil script enregistre toute ton activité,
+Puis nettoie avec col pour la clarté de l'unité.
+Le multiplexeur screen te permet de rester connecté,
+Même si ta connexion vient à être interrompue ou coupée.
+
+[Refrain]
+Configure ton système, maîtrise ton terminal,
+De la console au noyau, le contrôle est vital.
+Gère tes processus, tes journaux et tes fichiers,
+Avec Debian, le savoir est bien maîtrisé.
+
+[Couplet 2]
+Le paquet procps surveille tout avec ps et top,
+Le signal neuf SIGKILL fait s'arrêter le shop.
+Pour la priorité utilise la valeur de politesse nice,
+De dix-neuf pour le bas à moins vingt pour le vice.
+Si le système plante utilise les touches de secours,
+La touche s synchronise sans aucun détour.
+La touche u remonte en lecture seule le système,
+Pour protéger tes données et éviter le problème.
+
+[Refrain]
+Configure ton système, maîtrise ton terminal,
+De la console au noyau, le contrôle est vital.
+Gère tes processus, tes journaux et tes fichiers,
+Avec Debian, le savoir est bien maîtrisé.
+
+[Pont]
+Le paquet etckeeper sauvegarde tes configurations,
+Avec Git ou Mercurial pour éviter les tensions.
+Planifie tes tâches avec cron ou avec at,
+Pour que tes programmes tournent sans aucun débat.
+
+[Refrain final]
+Configure ton système, maîtrise ton terminal,
+De la console au noyau, le contrôle est vital.
+Gère tes processus, tes journaux et tes fichiers,
+Avec Debian, le savoir est bien maîtrisé.
+
+[Outro]
+Respecte les normes XDG et les standards ANSI,
+La gestion Debian est une science infinie.

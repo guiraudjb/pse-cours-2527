@@ -1,0 +1,53 @@
+TITRE : Debian Roots Riddim
+
+[Intro]
+Dans l'univers UNIX, la vibration est profonde,
+Sous Debian, le shell est le maître du monde.
+
+[Couplet 1]
+Le sigle POSIX définit la syntaxe commune,
+Bash est le standard, le roi de la fortune.
+Le fichier dot bashrc personnalise ton chemin,
+Pour définir le PATH ou ton éditeur de demain.
+Ctrl-C pour stopper, Ctrl-Z pour la tâche de fond,
+Tab pour l'autocomplétion, c'est la bonne chanson.
+Le descripteur zéro est l'entrée standard,
+Le un pour la sortie, le deux pour l'erreur de départ.
+
+[Refrain]
+Oh, maîtrise les commandes, reste dans la lumière,
+De la navigation jusqu'à la gestion entière.
+Respecte les standards, garde le rythme et la foi,
+Le système Debian guide chacun de tes pas.
+
+[Couplet 2]
+Vim ou Emacs pour écrire tes textes sacrés,
+Vim.basic est meilleur pour la syntaxe colorée.
+Utilise less pour lire, sans jamais te perdre,
+Avec l'option R pour les couleurs à apprendre.
+mkdir pour les dossiers, cp pour les copier,
+Chmod pour les droits, ne les laisse pas s'envoler.
+Tar pour l'archivage, gzip pour compresser,
+Et kill pour les processus qu'il faut arrêter.
+
+[Refrain]
+Oh, maîtrise les commandes, reste dans la lumière,
+De la navigation jusqu'à la gestion entière.
+Respecte les standards, garde le rythme et la foi,
+Le système Debian guide chacun de tes pas.
+
+[Pont]
+Le pipe passe les données, le tube est ouvert,
+Sed et awk transforment le texte de l'univers.
+Les expressions rationnelles en BRE ou en ERE,
+Pour extraire les champs et ne jamais s'égarer.
+
+[Refrain final]
+Oh, maîtrise les commandes, reste dans la lumière,
+De la navigation jusqu'à la gestion entière.
+Respecte les standards, garde le rythme et la foi,
+Le système Debian guide chacun de tes pas.
+
+[Outro]
+Le succès est zéro, l'erreur est non nulle,
+Dans le terminal, la connaissance circule.

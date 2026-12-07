@@ -1,0 +1,53 @@
+TITRE : Debian Roots Riddim
+
+[Intro]
+Écoute le rythme de la gestion des paquets
+Debian est stable, on garde le système intact
+
+[Couplet 1]
+Dpkg est le bas niveau pour le dépaquetage
+Mais pour les dépendances utilise apt install le sage
+Avec apt-cache policy tu vois les versions
+Et apt-rdepends cherche les relations
+Si le paquet est cassé ne panique pas mon ami
+Utilise apt fix-broken install pour sortir de l'ennui
+Et dpkg configure a pour tout réparer
+Dans le répertoire info les scripts vont t'aider
+
+[Refrain]
+Gère tes paquets avec sagesse et avec soin
+APT et Dpkg sont tes seuls témoins
+Vérifie l'intégrité avec les sommes MD5
+Pour un système Debian qui reste toujours frais
+
+[Couplet 2]
+Le fichier Release signe toute l'archive
+Avec GPG la sécurité est très vive
+La priorité de cinq cents est la norme habituelle
+Mais mille un permet un retour vers l'ancienne échelle
+Pour les archives spéciales la priorité est de un
+NotAutomatic yes pour ne pas faire de faux pas d'un
+Si le cache est corrompu supprime le répertoire
+Dans var lib apt pour retrouver la lumière
+
+[Refrain]
+Gère tes paquets avec sagesse et avec soin
+APT et Dpkg sont tes seuls témoins
+Vérifie l'intégrité avec les sommes MD5
+Pour un système Debian qui reste toujours frais
+
+[Pont]
+L'apt-pinning est risqué pour les novices
+Utilise le fichier preferences avec prudence et service
+Pour limiter le débit à huit cents Kib/sec
+Configure le Dl-Limit pour un réseau sans stress
+
+[Refrain final]
+Gère tes paquets avec sagesse et avec soin
+APT et Dpkg sont tes seuls témoins
+Vérifie l'intégrité avec les sommes MD5
+Pour un système Debian qui reste toujours frais
+
+[Outro]
+Respecte l'ABI et la structure du deb
+La gestion de Debian est un pur reggae

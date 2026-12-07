@@ -1,0 +1,53 @@
+TITRE : Debian Data Riddim Riddim
+
+[Intro]
+Osamu Aoki guide nos pas vers la sécurité
+Sous Debian la donnée est en toute liberté
+
+[Couplet 1]
+Pour l'archivage tar est le standard de fait
+Avec gzip ou bzip2 pour un taux de compression parfait
+xz-utils remplace lzma avec un taux supérieur
+Pendant que p7zip utilise le LZMA avec ardeur
+L'outil cpio est de style UNIX System V
+Avec find pour les scripts de sauvegarde de vie
+Ne positionne pas la variable TAPE sans savoir
+Car le comportement de tar va pouvoir s'en aller
+
+[Refrain]
+Sauvegarde tes données, planifie et redondance
+Chiffre tes secrets, protège ta confiance
+De l'archive au réseau, garde tout en sécurité
+C'est la règle d'or pour la pérennité
+
+[Couplet 2]
+Rsync fait le transfert delta pour gagner du temps
+Avec l'option u pour sauter les fichiers plus récents
+Le partage SMB via Samba est pour Windows
+NFS passe par le noyau pour les Linux flows
+Pour protéger tes clés SSH et tes mots de passe
+Utilise LUKS et dm-crypt pour que rien ne s'efface
+Ne code jamais en dur un mot de passe dans un script
+Même sur un système de confiance, c'est un risque de type crypt
+
+[Refrain]
+Sauvegarde tes données, planifie et redondance
+Chiffre tes secrets, protège ta confiance
+De l'archive au réseau, garde tout en sécurité
+C'est la règle d'or pour la pérennité
+
+[Pont]
+Cent ans pour le papier et l'encre qui reste
+Trente ans pour la bande et la disquette qui s'efface
+Dix mille cycles pour la mémoire Flash en mémoire
+Mille cycles pour le CD et le DVD-RW en série
+
+[Refrain final]
+Sauvegarde tes données, planifie et redondance
+Chiffre tes secrets, protège ta confiance
+De l'archive au réseau, garde tout en sécurité
+C'est la règle d'or pour la pérennité
+
+[Outro]
+Git est distribué pour gérer ton code source
+Debian protège tes données avec force

@@ -1,0 +1,53 @@
+TITRE : Conversion Debian Riddim
+
+[Intro]
+Écoute le son de la donnée qui circule,
+Sur Debian le système, la conversion est utile.
+
+[Couplet 1]
+Pour le texte on utilise iconv le premier,
+Avec l'option f et t pour changer de métier.
+Le paquet libc6 nous donne cet outil essentiel,
+Pour passer de l'ASCII à l'UTF-8 universel.
+Si les fins de ligne sont en LF ou en CR-LF,
+Fromdos ou todos règlent le problème sans grief.
+Mais avec sed on évite les erreurs de style,
+Pour unifier MSDOS, c'est bien plus agile.
+
+[Refrain]
+Convertir, transformer, c'est la règle de vie,
+De l'XML au PDF, tout est bien défini.
+Du texte au graphique, du code au format,
+Le guide de Debian nous montre le bon état.
+
+[Couplet 2]
+Le XML structure les données avec ses balises,
+XSLT transforme tout, sans aucune emprise.
+Pour le PDF on appelle Ghostscript en renfort,
+Avec pdfwrite, le document est très fort.
+Si tu veux des images ou des dessins vectoriels,
+SVG ou Inkscape sont les outils essentiels.
+Pour les mails en MIME on utilise le Base64,
+Si l'UTF-8 japonais est ton seul vrai choix.
+
+[Refrain]
+Convertir, transformer, c'est la règle de vie,
+De l'XML au PDF, tout est bien défini.
+Du texte au graphique, du code au format,
+Le guide de Debian nous montre le bon état.
+
+[Pont]
+Pandoc est le marqueur global de la conversion,
+Calibre gère les livres avec précision.
+Alien transforme les paquets RPM en deb,
+Pour que sur ton système tout soit bien prêt.
+
+[Refrain final]
+Convertir, transformer, c'est la règle de vie,
+De l'XML au PDF, tout est bien défini.
+Du texte au graphique, du code au format,
+Le guide de Debian nous montre le bon état.
+
+[Outro]
+Respecte bien les encodages et la syntaxe,
+C'est la loi de la donnée, la règle mathématique.

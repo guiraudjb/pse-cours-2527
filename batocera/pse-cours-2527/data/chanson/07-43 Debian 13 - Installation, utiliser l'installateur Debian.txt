@@ -1,0 +1,53 @@
+TITRE : Debian Trixie Riddim
+
+[Intro]
+L'installateur Debian arrive dans la lumière
+Prépare ton système, oublie toute la poussière
+
+[Couplet 1]
+En mode graphique ou bien en mode texte
+La souris ne marche pas si le texte est l'index
+Priorité high pour automatiser le chemin
+Mais medium ou low pour le mode manuel enfin
+La priorité critical pour les erreurs sérieuses
+Sur la quatrième console les messages sont express
+Alt plus F quatre pour voir les journaux
+Alt plus F un pour revenir vers le haut
+
+[Refrain]
+Installer Debian, c'est le rythme du savoir
+De l'IPv4 à l'IPv6, faut bien tout contrôler
+Partitionner le disque, configurer le réseau
+Avec le guide complet, on devient un vrai pro
+
+[Couplet 2]
+Si la mémoire est basse, crée du swap pour aider
+Un à deux Go pour ne pas voir le système geler
+Le compte root est le superutilisateur puissant
+Mais pour l'usage quotidien, l'utilisateur est prudent
+Le programme grub amorce l'architecture amd64
+Le LVM combine les volumes pour de grands écarts
+Le RAID un pour la fiabilité des données
+Le RAID zéro pour la performance demandée
+
+[Refrain]
+Installer Debian, c'est le rythme du savoir
+De l'IPv4 à l'IPv6, faut bien tout contrôler
+Partitionner le disque, configurer le réseau
+Avec le guide complet, on devient un vrai pro
+
+[Pont]
+L'algorithme AES protège tes données sensibles
+Depuis deux mille par l'ANST pour des vies fertiles
+Le miroir deb point deb point org est le guide
+Pour les mises à jour, que ton accès soit fluide
+
+[Refrain final]
+Installer Debian, c'est le rythme du savoir
+De l'IPv4 à l'IPv6, faut bien tout contrôler
+Partitionner le disque, configurer le réseau
+Avec le guide complet, on devient un vrai pro
+
+[Outro]
+Systemd est l'initialisation par défaut
+Debian Trixie est là, c'est le nouveau saut

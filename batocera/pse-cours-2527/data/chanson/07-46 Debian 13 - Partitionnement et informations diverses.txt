@@ -1,0 +1,53 @@
+TITRE : Debian Roots Riddim
+
+[Intro]
+Installation de Debian, architecture amd64,
+Partitionner le disque, c'est la clé du combat.
+
+[Couplet 1]
+La partition racine est le point de départ,
+Contient etc, bin, sbin, lib, dev et usr.
+Le répertoire home est pour tes fichiers personnels,
+Pendant que var garde les données variables et les mails.
+Le swap est une mémoire virtuelle sur le disque,
+Égal à la RAM, c'est le conseil du spécialiste.
+Pas moins de cinq cent douze Mo pour cet espace,
+Pour que ton système garde toujours sa place.
+
+[Refrain]
+Partitionne avec sagesse, gère ton espace,
+Debian GNU/Linux, que la lumière passe.
+De la racine au swap, organise ton système,
+Pour un Linux stable, c'est le bon théorème.
+
+[Couplet 2]
+Si tu es en BIOS, msdos est la table,
+Mais avec l'UEFI, le format gpt est stable.
+Sda est le premier disque, sdb le second,
+Sda1 est la partition, c'est la bonne chanson.
+Pour GNOME il faut quatre mille cent quatre-vingt-quatre Mo,
+Mais pour une installation minimale, six cent quarante-sept Mo.
+Utilise debootstrap pour une méthode manuelle,
+Et grub2 pour l'amorçage, c'est essentiel.
+
+[Refrain]
+Partitionne avec sagesse, gère ton espace,
+Debian GNU/Linux, que la lumière passe.
+De la racine au swap, organise ton système,
+Pour un Linux stable, c'est le bon théorème.
+
+[Pont]
+Le répertoire tmp fait quatre-ante à cent Mo,
+Le protocole PLIP passe par un câble Null-Modem, c'est beau.
+PPPoE pour l'ADSL et le téléchargement,
+Le programme partman gère le redimensionnement.
+
+[Refrain final]
+Partitionne avec sagesse, gère ton espace,
+Debian GNU/Linux, que la lumière passe.
+De la racine au swap, organise ton système,
+Pour un Linux stable, c'est le bon théorème.
+
+[Outro]
+Respecte la norme, l'arborescence est sacrée,
+Debian est installée, le système est ancré.

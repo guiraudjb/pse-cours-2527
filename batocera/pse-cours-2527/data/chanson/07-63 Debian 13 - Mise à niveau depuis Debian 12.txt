@@ -1,0 +1,53 @@
+TITRE : Trixie Vibration Riddim
+
+[Intro]
+Prépare ton système pour la grande transition
+Debian treize arrive avec sa nouvelle mission
+
+[Couplet 1]
+Sauvegarde ton etc et tes fichiers de configuration
+Le répertoire home et tes dotfiles pour la protection
+Dpkg get selections pour garder tes paquets
+Aptitude et ses pkgstates ne doivent pas s'effacer
+Informer les utilisateurs avant le grand changement
+Utilise screen ou tmux pour ton accès distant
+Si le watchdog micro-evtd tourne sur ta machine
+Arrête le démon pour que la mise à niveau soit divine
+
+[Refrain]
+Trixie Trixie, la mise à niveau est là
+Nettoie tes sources pour ne pas faire de faux pas
+Trixie Trixie, garde le rythme et la foi
+Debian treize guide chacun de tes choix
+
+[Couplet 2]
+Supprime les backports et les sources tierces
+Le format deb huit deux deux est la nouvelle adresse
+Dans sources dot list dot d avec debian dot sources
+Le service CDN pour télécharger sans écorces
+Vérifie l'espace sur la partition var
+Apt full upgrade pour ne pas s'égarer
+Si le noyau est en panne utilise l'initrd
+Ou le mode emergency target pour être en liberté
+
+[Refrain]
+Trixie Trixie, la mise à niveau est là
+Nettoie tes sources pour ne pas faire de faux pas
+Trixie Trixie, garde le rythme et la foi
+Debian treize guide chacun de tes choix
+
+[Pont]
+Installe le métapaquet linux image pour le futur
+Apt autoremove pour un système bien pur
+Purge les config files pour éviter les erreurs
+Et les paquets obsolètes pour plus de bonheur
+
+[Refrain final]
+Trixie Trixie, la mise à niveau est là
+Nettoie tes sources pour ne pas faire de faux pas
+Trixie Trixie, garde le rythme et la foi
+Debian treize guide chacun de tes choix
+
+[Outro]
+La mise à jour est finie, le système est serein
+Debian treize Trixie, pour un nouveau demain

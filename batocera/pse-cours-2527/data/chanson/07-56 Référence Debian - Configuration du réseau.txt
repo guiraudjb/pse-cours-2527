@@ -1,0 +1,53 @@
+TITRE : Debian Network Riddim
+
+[Intro]
+Écoute le rythme de la configuration,
+Debian guide ta connexion.
+
+[Couplet 1]
+Pour le nom d'hôte le mécanisme NSS est là,
+Dans nsswitch.conf l'ordre ne se trompe pas.
+Le fichier hosts ou le DNS en priorité,
+Avec resolvconf tout devient automatique.
+Pour le réseau local le mDNS est ton ami,
+Sur deux cent vingt quatre point zéro point zéro point deux cent cinquante et un il réagit.
+Le paquet dnsutils avec dig ou nslookup,
+Vérifie tes zones sans faire de faux pas.
+
+[Refrain]
+Configure ton réseau avec sagesse et précision,
+Évite les conflits pour une bonne transmission.
+Du bureau au serveur, maîtrise ton système,
+Debian est la clé pour que tout fonctionne bien.
+
+[Couplet 2]
+Sur un ordinateur de bureau utilise NetworkManager,
+Mais sur un serveur évite ce gestionnaire.
+Pour l'infonuagique netplan.io est la voie,
+Avec des fichiers YAML pour dicter sa loi.
+Le MTU est la taille maximale du paquet,
+Pour l'IPv4 moins quarante donne le MSS correct.
+Pour l'IPv6 moins soixante est la règle à suivre,
+Pour que la fragmentation ne puisse pas nous nuire.
+
+[Refrain]
+Configure ton réseau avec sagesse et précision,
+Évite les conflits pour une bonne transmission.
+Du bureau au serveur, maîtrise ton système,
+Debian est la clé pour que tout fonctionne bien.
+
+[Pont]
+Oublie ifconfig et utilise iproute2,
+Avec ip addr et ip route tout est résolu.
+Netfilter et NAT protègent ton infrastructure,
+Avec nftables ou iptables pour la sécurité pure.
+
+[Refrain final]
+Configure ton réseau avec sagesse et précision,
+Évite les conflits pour une bonne transmission.
+Du bureau au serveur, maîtrise ton système,
+Debian est la clé pour que tout fonctionne bien.
+
+[Outro]
+Respecte les règles de la rfc dix neuf cent dix-huit,
+Et ton réseau Debian sera toujours en fête.

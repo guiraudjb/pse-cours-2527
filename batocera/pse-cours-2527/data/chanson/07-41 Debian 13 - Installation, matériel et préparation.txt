@@ -1,0 +1,53 @@
+TITRE : Debian Vibration Riddim
+
+[Intro]
+Écoute le rythme du logiciel libre,
+Debian arrive pour changer ton équilibre.
+
+[Couplet 1]
+En mille neuf cent quatre-vingt-treize Ian Murdock a lancé,
+Un projet de bénévoles pour la liberté de partager.
+Le noyau Linux est apparu en mille neuf cent quatre-vingt-onze,
+Grâce à Linus Torvalds, la puissance se combine.
+GNU est un projet de mille neuf cent quatre-vingt-quatre,
+Pour des outils libres qui ne sont pas des erreurs.
+GNU/Linux est le système complet et fonctionnel,
+Plus qu'un simple noyau, un ensemble essentiel.
+
+[Refrain]
+Debian est libre, Debian est stable,
+Un système robuste, une force incroyable.
+Respecte les DFSG et le contrat social,
+Pour un monde ouvert, un progrès radical.
+
+[Couplet 2]
+L'installateur d-i détecte tout ton matériel,
+Avec debootstrap et tasksel, c'est naturel.
+Pour un bureau, deux Go de RAM sont recommandés,
+Et dix Go de disque pour bien travailler.
+Si tu as un UEFI, utilise le schéma GPT,
+Pour partitionner ton disque sans aucun regret.
+Attention au fast boot de Windows, désactive-le vite,
+Pour que ton dual boot ne soit pas un délit.
+
+[Refrain]
+Debian est libre, Debian est stable,
+Un système robuste, une force incroyable.
+Respecte les DFSG et le contrat social,
+Pour un monde ouvert, un progrès radical.
+
+[Pont]
+Sauvegarde tes données avant de partitionner,
+Car le risque de perte peut tout effacer.
+Utilise lsusb ou lspci pour tes puces,
+Identifie le vendor pour éviter les astuces.
+
+[Refrain final]
+Debian est libre, Debian est stable,
+Un système robuste, une force incroyable.
+Respecte les DFSG et le contrat social,
+Pour un monde ouvert, un progrès radical.
+
+[Outro]
+Mille développeurs pour la communauté,
+Debian GNU/Linux, la pure liberté.

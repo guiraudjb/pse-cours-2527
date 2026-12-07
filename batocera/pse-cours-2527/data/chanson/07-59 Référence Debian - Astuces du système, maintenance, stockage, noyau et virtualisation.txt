@@ -1,0 +1,53 @@
+TITRE : Debian Roots Riddim
+
+[Intro]
+Sous Debian la gestion est une science
+Écoute le rythme de la maintenance en conscience
+
+[Couplet 1]
+Qui est connecté avec la commande who
+w donne l'activité pour nous tenir au courant de tout
+last montre les accès et lastb les échecs
+dans utmp et wtmp les fichiers sont les seuls réflexes
+lspci pour le PCI et lsusb pour les ports
+lshw donne la vue sur tous les matériels forts
+acpi gère l'énergie avec un grand calme
+et smartmontools surveille le disque sans aucune alarme
+
+[Refrain]
+Maintenance et stockage, sécurité du système
+Virtualisation et noyau, c'est notre emblème
+Debian est la base, le savoir est la clé
+Pour gérer tes données sans jamais s'égarer
+
+[Couplet 2]
+Vérifie l'intégrité avec le paquet debsums
+même si pour l'audit c'est un peu trop de faux-semblants
+clamav scanne les virus avec clamscan
+et chkrootkit débusque les rootkits qui se cachent là
+df et du mesurent l'espace sur le disque
+parted et fdisk pour que le partitionnement soit fixe
+GPT pour l'UEFI et MBR pour l'ancien
+LVM2 crée des volumes logiques pour le lien
+
+[Refrain]
+Maintenance et stockage, sécurité du système
+Virtualisation et noyau, c'est notre emblème
+Debian est la base, le savoir est la clé
+Pour gérer tes données sans jamais s'égarer
+
+[Pont]
+dd crée l'image avec if et of
+mount avec loop pour que le montage soit prof
+KVM pour la machine virtuelle au niveau processeur
+QEMU émule tout avec beaucoup de valeur
+
+[Refrain final]
+Maintenance et stockage, sécurité du système
+Virtualisation et noyau, c'est notre emblème
+Debian est la base, le savoir est la clé
+Pour gérer tes données sans jamais s'égarer
+
+[Outro]
+Ne lance jamais fsck sur un système monté
+Reste vigilant pour que ton Debian soit protégé
