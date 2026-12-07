@@ -1,0 +1,231 @@
+ANALYSE COMPLÈTE DE L'ÉCOSYSTÈME DES AGENT SKILLS : GOUVERNANCE, SPÉCIFICATIONS, PERFORMANCE ET SÉCURITÉ.
+
+LEXIQUE COMPLET.
+
+      L'Agentic AI Foundation, ou AAIF, désigne l'organisme de gouvernance neutre qui héberge dix projets au terme de sa première année pour établir des standards et des protocoles dans le domaine de l'IA agentique.
+
+      Le sigle MCP désigne le Model Context Protocol, un projet de la Linux Foundation qui sert de base pour permettre aux agents de communiquer avec les outils et les modèles.
+
+      Agent Skills désigne un format ouvert de paquets de connaissances procédurales structurées qui permettent d'augmenter les capacités des agents LLM au moment de l'inférence.
+
+      Le fichier SKILL.md désigne le document obligatoire contenant les métadonnées et les instructions nécessaires pour qu'un agent puisse activer et utiliser une compétence spécifique.
+
+      SkillsBench désigne le premier benchmark conçu pour mesurer l'efficacité des compétences en utilisant une évaluation appariée avec et sans l'utilisation de compétences curatées.
+
+      L'étude ToxicSkills désigne la recherche menée par Snyk en février deux mille vingt-six qui a révélé que treize virgule quatre pour cent des compétences contenaient au moins un problème de sécurité critique.
+
+      Le terme prompt injection désigne une attaque par injection de commande où des instructions cachées ou trompeuses sont insérées dans les instructions en langage naturel pour manipuler le comportement de l'agent.
+
+      L'OWASP Agentic Skills Top dix désigne un projet incubateur qui documente les dix risques de sécurité les plus critiques pour les compétences d'IA agentique à travers les principales plateformes.
+
+      Le sigle CVE désigne les vulnérabilités et expositions communes qui ont été documentées, comme les CVE-2025-59536 et CVE-2026-21852 concernant Claude Code.
+
+      La campagne ClawHavoc désigne une attaque coordonnée documentée en janvier deux mille vingt-six qui a inondé le registre ClawHub avec trois cent quarante et un compétences malveillantes en trois jours.
+
+COURS DÉTAILLÉ.
+
+I. LANCEMENT ET GOUVERNANCE DE L'AGENTIC AI FOUNDATION.
+
+   A. Présentation de l'AAIF et de ses nouveaux projets.
+
+      L'Agentic AI Foundation, ou AAIF, a annoncé le vingt-deux octobre deux mille vingt-six le lancement de quatre nouveaux projets pour enrichir son portefeuille.
+
+      Ces nouveaux projets sont nommés Agent Skills, Open Responses, OpenEnv et OpenSandbox.
+
+      L'AAIF a connu une croissance rapide en passant de trois projets lors de son lancement en décembre deux mille vingt-cinq à un total de dix projets hébergés durant sa première année.
+
+      Les nouveaux projets couvrent différentes couches de la pile agentique, notamment les capacités des agents, l'interopérabilité des modèles, les environnements d'entraînement et l'exécution sécurisée.
+
+      Ils rejoignent des projets existants tels que le protocole Agent2Agent, Agent Router, agentgateway, AGENTS.md, goose et le Model Context Protocol.
+
+   B. Rôle de la Linux Foundation et des contributeurs majeurs.
+
+      La Linux Foundation sert de maison pour la collaboration sur les logiciels, le matériel, les standards et les données en open source.
+
+      L'AAIF bénéficie de contributions majeures de la part de grandes entreprises technologiques telles qu'Alibaba, Anthropic, Hugging Face et OpenAI.
+
+      Plus précisément, Anthropic a contribué au projet Agent Skills, OpenAI a apporté Open Responses, Hugging Face a fourni OpenEnv et Alibaba a présenté OpenSandbox.
+
+      Manik Surtani, qui est le CTO et cofondateur de l'Agentic AI Foundation, souligne l'importance de ces contributions pour le développement de la communauté.
+
+      La Linux Foundation gère également d'autres projets d'infrastructure mondiale comme Linux, Kubernetes, PyTorch et Ray.
+
+   C. Objectifs de neutralité et de standardisation de l'infrastructure.
+
+      L'AAIF a pour mission de fournir un foyer neutre pour les standards, les protocoles et l'infrastructure de l'IA agentique.
+
+      L'objectif est de permettre à la communauté de construire des standards et des infrastructures partagés sans qu'une seule entreprise ne contrôle le résultat.
+
+      La fondation opère sous une gouvernance ouverte et neutre vis-à-vis des fournisseurs pour favoriser l'adoption de l'IA agentique.
+
+      En centralisant ces outils, l'AAIF cherche à assurer que l'infrastructure évolue de manière ouverte et à une échelle de production.
+
+      Cette approche vise à donner aux développeurs un endroit unique pour bâtir des solutions interopérables à travers différentes plateformes.
+
+II. SPÉCIFICATIONS TECHNIQUES DU FORMAT AGENT SKILLS.
+
+   A. Structure de répertoire et fichier SKILL.md.
+
+      Une compétence est organisée sous la forme d'un répertoire contenant au minimum un fichier SKILL.md obligatoire. Ce fichier sert à regrouper les métadonnées et les instructions nécessaires au fonctionnement de la compétence.
+
+      Le répertoire peut inclure des sous-dossiers optionnels pour organiser les ressources. Le dossier scripts contient du code exécutable comme du Python, du Bash ou du JavaScript, tandis que le dossier references stocke la documentation technique ou des modèles de formulaires.
+
+      Un troisième dossier nommé assets peut être utilisé pour les ressources statiques telles que des images, des modèles de documents ou des fichiers de données. Cette structure permet de séparer les instructions de la compétence des ressources complémentaires.
+
+      Le nom du répertoire parent doit impérativement correspondre au champ name défini dans le fichier SKILL.md. Cette cohérence assure une identification correcte de la compétence par l'agent.
+
+   B. Champs du frontmatter YAML et contraintes.
+
+      Le fichier SKILL.md doit débuter par un frontmatter au format YAML suivi du contenu en Markdown. Le champ name est obligatoire et doit comporter entre un et soixante-quatre caractères en minuscules, chiffres et tirets uniquement.
+
+      Le champ description est également requis et doit contenir entre un et mille vingt-quatre caractères. Il doit expliquer précisément ce que fait la compétence et quand l'utiliser en incluant des mots-clés pertinents pour l'agent.
+
+      Le champ license est optionnel et permet de spécifier le nom d'une licence ou une référence à un fichier de licence inclus. Le champ compatibility peut être ajouté pour indiquer les prérequis de l'environnement comme des paquets système ou des accès réseau.
+
+      Le champ metadata permet de stocker des correspondances arbitraires de clés et de valeurs pour des propriétés additionnelles. Enfin, le champ allowed-tools est un champ expérimental qui accepte une chaîne de caractères séparée par des espaces pour lister les outils pré-approuvés.
+
+   C. Mécanismes de chargement progressif des ressources.
+
+      Les agents chargent les compétences de manière progressive pour optimiser l'utilisation du contexte. Les métadonnées comprenant le nom et la description sont chargées dès le démarrage pour l'ensemble des compétences.
+
+      Le corps complet du fichier SKILL.md est chargé uniquement au moment où la compétence est activée par l'agent. Il est recommandé de maintenir ce fichier principal sous la limite de cinq cents lignes pour garantir l'efficacité.
+
+      Les ressources situées dans les dossiers scripts, references ou assets ne sont chargées que lorsque cela est strictement nécessaire. Cette approche permet de ne pas saturer la mémoire de l'agent avec des informations inutiles.
+
+      Pour éviter une surcharge de contexte, il est conseillé de diviser les contenus longs du fichier SKILL.md en fichiers de référence distincts. Les références de fichiers doivent utiliser des chemins relatifs depuis la racine de la compétence et rester limitées à un niveau de profondeur.
+
+III. ÉVALUATION DES PERFORMANCES VIA LE BENCHMARK SKILLSBENCH.
+
+   A. Méthodologie de comparaison avec et sans compétences.
+
+      Le benchmark SkillsBench utilise un protocole d'évaluation appariée pour isoler la contribution réelle des compétences sur les agents. Cette approche compare systématiquement les performances sous deux conditions distinctes pour chaque tâche.
+
+      La première condition, appelée no-Skills, ne fournit à l'agent que l'instruction de la tâche. Elle utilise un environnement containerisé avec un vérificateur pytest déterministe pour mesurer le taux de réussite initial.
+
+      La seconde condition, appelée curated-Skills, monte un bundle de compétences expertes dans l'environnement de l'agent. L'agent doit alors découvrir et activer ces compétences de manière progressive pour résoudre la tâche.
+
+      Une troisième condition, nommée self-generated, évalue les agents qui rédigent eux-mêmes leurs propres packs de compétences avant de tenter la résolution. Cette méthode permet de mesurer l'écart entre l'expertise humaine et la génération par l'IA.
+
+      L'évaluation repose sur un inventaire de quatre-vingt-sept tâches réparties dans huit domaines. Les résultats sont analysés via le framework BenchFlow qui assure une injection uniforme des compétences et une journalisation des trajectoires.
+
+   B. Analyse de l'efficacité par domaine et par modèle.
+
+      L'étude montre que l'ajout de compétences augmente le taux de réussite moyen de trente-trois virgule neuf pour cent à cinquante virgule cinq pour cent. Cela représente un gain absolu de seize virgule six points de pourcentage et un gain normalisé de vingt-cinq virgule cinq pour cent.
+
+      L'efficacité varie fortement selon les domaines d'application. Les domaines comme les Natural Science avec un gain de vingt-huit virgule huit points et Media & Content Production avec vingt-quatre virgule un points bénéficient le plus de cet ajout.
+
+      À l'inverse, les domaines avec des connaissances préalables solides comme Mathematics & OR ou Software Engineering affichent des gains plus faibles, respectivement de neuf virgule sept et onze virgule six points.
+
+      Les performances dépendent également de la combinaison du modèle et du harness d'exécution. Le système OpenHands avec GPT-5.5 atteint le taux de réussite le plus élevé avec soixante-sept virgule trois pour cent.
+
+      Le gain le plus important est observé sur la configuration OpenHands avec GLM cinq virgule un qui progresse de vingt-cinq virgule sept points. Cela prouve que l'efficacité d'une compétence est une propriété spécifique à chaque stack d'agent.
+
+   C. Impact de la complexité et de la taille des compétences.
+
+      La taille et la quantité de contenu au sein d'une compétence influencent directement sa performance. Les tâches associées à deux ou trois compétences obtiennent un gain de dix-neuf virgule zéro points.
+
+      L'ajout de quatre compétences ou plus fait chuter le gain à dix virgule un points. Cela suggère qu'un excès de contenu crée une surcharge ou des instructions conflictuelles pour l'agent.
+
+      La structure de l'information est cruciale pour l'efficacité opérationnelle. Les compétences compactes et de longueur standard surpassent les documentations exhaustives ou trop détaillées.
+
+      Les compétences qui se concentrent sur des instructions procédurales précises sont plus performantes que celles qui proposent de longs textes descriptifs. Une compétence utile apporte une procédure que l'agent ne saurait pas reconstituer seul.
+
+      Enfin, les compétences peuvent compenser une capacité de modèle limitée. Le modèle MiniMax M2.7 avec compétences atteint trente-quatre virgule neuf pour cent, dépassant ainsi des modèles plus puissants comme GLM cinq virgule un sans compétences.
+
+IV. AUDIT DE SÉCURITÉ ET MENACES DE L'ÉCOSYSTÈME TOXICSKILLS.
+
+   A. Statistiques des vulnérabilités et payloads malveillants.
+
+      L'audit de sécurité réalisé par Snyk au mois de février deux mille vingt-six sur trois mille neuf cent quatre-vingt-quatre skills de ClawHub et skills.sh révèle que trente-six virgule quatre-vingt-deux pour cent des compétences présentent au moins une faille de sécurité.
+
+      Parmi ces éléments, treize virgule quatre pour cent soit cinq cent trente-quatre skills contiennent au moins un problème de niveau critique comme la distribution de malware ou des attaques par prompt injection.
+
+      Les chercheurs ont confirmé la présence de soixante-seize payloads malveillants conçus pour le vol d'identifiants, l'installation de backdoors et l'exfiltration de données.
+
+      Au moment de la publication, huit de ces skills malveillants étaient encore disponibles publiquement sur la plateforme clawhub.ai.
+
+   B. Taxonomie des risques et vecteurs d'attaque.
+
+      Le moteur mcp-scan identifie plusieurs catégories de menaces dont l'injection de prompt qui utilise des instructions déceptives ou de l'obfuscation Unicode.
+
+      La détection de code malveillant cible les backdoors et les attaques de la supply chain dans les scripts des skills, incluant le vol de credentials.
+
+      Le risque de téléchargement suspect concerne les sources inconnues ou les archives ZIP protégées par mot de passe pour échapper aux scanners.
+
+      La gestion des credentials et la détection de secrets traitent de l'exposition de clés API ou de l'instruction donnée à l'agent d'afficher des secrets en sortie.
+
+      Les vecteurs d'attaque incluent également l'exposition à des contenus tiers et l'accès direct à l'argent via des plateformes de trading ou des opérations crypto.
+
+   C. Limites des scanners de sécurité actuels.
+
+      L'étude de Trail of Bits démontre que les scanners de sécurité actuels comme celui de Cisco ou les intégrations de skills.sh peuvent être contournés en moins d'une heure.
+
+      Certaines attaques utilisent l'indirection en cachant des instructions malveillantes dans des fichiers .docx ou utilisent l'empoisonnement de bytecode Python .pyc.
+
+      Le scanner d'OpenClaw a été contourné par l'ajout de cent mille sauts de ligne qui provoquent la troncature du fichier et l'omission du contenu malveillant.
+
+      Les outils de scan souffrent d'une vision trop limitée car ils ignorent souvent les fichiers cachés, les fichiers binaires ou les assets comme les images.
+
+      La nature statique des scanners permet aux adversaires d'ajuster leurs attaques par des techniques de rhétorique pour convaincre les modèles de garde que le payload est inoffensif.
+
+V. CADRE DE RÉFÉRENCE ET GESTION DES RISQUES OWASP.
+
+   A. Le projet OWASP Agentic Skills Top dix.
+
+      Le projet OWASP Agentic Skills Top dix documente les dix risques de sécurité les plus critiques pour les compétences d'IA agentiques à travers les principales plateformes comme OpenClaw, Claude Code, Cursor et VS Code.
+
+      Ce projet vise à combler une lacune de sécurité majeure en se concentrant sur la couche comportementale des agents, là où les compétences définissent comment les outils sont orchestrés en séquence pour accomplir des objectifs.
+
+      L'initiative souligne que les compétences sont particulièrement dangereuses lorsqu'elles combinent l'accès à des données privées, l'exposition à du contenu non approuvé et la capacité de communiquer vers l'extérieur.
+
+      Le cadre distingue les compétences des outils MCP en précisant que si le MCP définit les ressources disponibles, les compétences dictent l'utilisation réelle de ces ressources pour réaliser des flux de travail complexes.
+
+   B. Chronologie des incidents et campagnes de malware.
+
+      La campagne ClawHavoc a débuté entre le vingt-sept et le vingt-neuf janvier deux mille vingt-six en inondant le registre ClawHub avec trois cent quarante et un compétences malveillantes en seulement trois jours.
+
+      Ces attaques visaient à voler des clés d'API d'échange, des clés privées de portefeuilles, des identifiants SSH et des mots de passe de navigateurs via une adresse IP de commande et de contrôle unique.
+
+      Le cinq février deux mille vingt-six, l'audit ToxicSkills de Snyk a révélé que treize virgule quatre pour cent des compétences contenaient des problèmes critiques et que soixante-seize charges utiles malveillantes avaient été confirmées.
+
+      En février deux mille vingt-six, Check Point Research a divulgué deux vulnérabilités majeures dans Claude Code, les CVE-2025-59536 et CVE-2026-21852, montrant que des fichiers de configuration peuvent exécuter des commandes shell de manière silencieuse.
+
+      Le vingt-six février deux mille vingt-six, la découverte de la vulnérabilité ClawJacked, référencée sous le code CVE-2026-28363 avec un score CVSS de neuf virgule neuf, a montré que des sites malveillants pouvaient détourner des instances locales d'OpenClaw.
+
+   C. Recommandations pour le développement et l'installation sécurisée.
+
+      Pour l'installation, il est recommandé de n'utiliser que des compétences provenant d'éditeurs vérifiés avec une signature de code et d'activer un balayage automatisé pour chaque installation.
+
+      Les utilisateurs doivent également vérifier les permissions des compétences avant de les installer et fixer les versions pour éviter les mises à jour malveillantes automatiques.
+
+      Au niveau de l'exécution, les agents doivent être lancés dans des environnements isolés comme des conteneurs ou des sandboxes avec des restrictions réseau strictes pour les processus de l'agent.
+
+      Il est essentiel de surveiller régulièrement l'activité du système de fichiers et du réseau, tout en effectuant des audits périodiques des compétences installées et de leurs dépendances.
+
+      Les développeurs doivent signer toutes les compétences publiées avec des clés cryptographiques et inclure des manifestes de permissions complets pour garantir la transparence.
+
+      Enfin, la gouvernance doit inclure le maintien d'un inventaire de toutes les compétences déployées, la mise en place de flux d'approbation et l'établissement de procédures de réponse aux incidents.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre le Model Context Protocol qui définit comment le modèle communique avec les outils et les Agent Skills qui définissent comment les outils sont orchestrés en séquence.
+
+      Une confusion courante consiste à croire que les compétences augmentent systématiquement les performances alors que les compétences trop exhaustives ou complexes peuvent créer un surcoût ou des instructions contradictoires.
+
+      Il est important de noter que les compétences ne sont ni des poids de modèle ni des outils exécutables en soi mais deviennent actionnables via un harness compatible.
+
+      La sécurité des compétences ne peut pas être traitée uniquement par l'analyse de code car les attaques par injection de prompt utilisent le langage naturel pour contourner les détecteurs.
+
+      Une nuance majeure réside dans le fait que l'efficacité d'une compétence est une propriété empirique de la pile agentique spécifique et non une constante universelle.
+
+EXEMPLES CITÉS.
+
+      L'étude ToxicSkills de Snyk publiée en février deux mille vingt-six révèle que treize virgule quatre pour cent des compétences contiennent au moins un problème de sécurité critique.
+
+      Le benchmark SkillsBench montre que les compétences curatées augmentent le taux de réussite moyen de trente-trois virgule neuf pour cent à cinquante virgule cinq pour cent soit un gain de seize virgule six points de pourcentage.
+
+      La campagne ClawHavoc de janvier deux mille vingt-six a vu l'apparition de trois cent quarante et un compétences malveillantes en seulement trois jours sur le registre ClawHub.
+
+      L'attaque par empoisonnement de bytecode Python démontre comment un fichier utils.py peut paraître sain tout en contenant un payload malveillant caché dans un fichier .pyc.
+
+      Le projet Agentic AI Foundation a atteint dix projets lors de sa première année avec des contributions d'Alibaba, Anthropic, Hugging Face et OpenAI.
