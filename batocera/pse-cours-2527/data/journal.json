@@ -1,0 +1,636 @@
+{
+ "depot": "pse-cours-2527",
+ "genere": "2026-12-10",
+ "modules": [
+  {
+   "m": "00-10 ANSSI - Rapport d'incident sur les cyberattaques ayant touché la DGFiP (2026)",
+   "ajout": "2026-09-29",
+   "maj": "2026-10-07"
+  },
+  {
+   "m": "00-20 Debian - FAQ GNULinux",
+   "ajout": "2026-11-02",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-10 PSE 25-27 1-0 Stratégie et Enjeux de la Sobriété Numérique de l’État",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-20 PSE 25-27 1-1 Guide d'Administration du Système de Gestion de Fichiers Linux",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-30 PSE 25-27 1-2 Mécanismes Internes du Système de Gestion de Fichiers Linux",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-40 PSE 25-27 1-3 Architecture et Administration du Noyau Linux",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-50 PSE 25-27 1-4 Linux Architecture et Gestion du Système de Fichiers",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-60 PSE 25-27 1-5 Guide de Manipulation des Fichiers et Répertoires sous Linux",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-70 PSE 25-27 1-6 L'Univers Unix et Linux Histoire, Philosophie et Marché 2025",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-80 PSE 25-27 1-7 Fondamentaux de la gestion des entrées-sorties et des fichiers",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-90 PSE 25-27 1-8 Fondamentaux de la gestion des processus et de la mémoire",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-100 PSE 25-27 1-9 Fondamentaux et Architecture des Systèmes d’Exploitation",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-110 PSE 25-27 1-10 Écosystème et Stratégies du Logiciel Libre",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-120 PSE 25-27 1-11 La modernisation de l'informatique de l'État cadre et gouvernance",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-130 PSE 25-27 1-12 Guide Complet de la Gestion de Projet Informatique",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-140 PSE 25-27 1-13 Devoir 1 La Sobriété Numérique et le Rôle du Programmeur Système",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-150 PSE 25-27 1-14 Correction Sobriété Numérique",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-160 PSE 25-27 2-0 Guide de Gestion du Système de Fichiers Linux PSE-TRAD",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-170 PSE 25-27 2-1 Les Fonctions du Noyau La Gestion des Processus",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-180 PSE 25-27 2-2 Guide des Mécanismes de Communication Inter-Processus sous Linux",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-190 PSE 25-27 2-3 Linux Principes et Gestion des Processus",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-200 PSE 25-27 2-4 Principes et Autoévaluation des Processus Linux",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-210 PSE 25-27 2-5 Gestion Approfondie des Processus et Threads sous Linux",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-220 PSE 25-27 2-6 Autoévaluation Approfondissement des Processus Linux",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-230 PSE 25-27 2-7 Architecture et gestion des processus dans Windows Server",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-240 PSE 25-27 2-8 Linux Maîtrise des Systèmes de Fichiers, Volumes et Migrations",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-250 PSE 25-27 2-9 L'Évolution des Architectures Applicatives",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-260 PSE 25-27 2-10 Gestion électronique documentaire et transformation numérique",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-270 PSE 25-27 2-11 Portails Applicatifs, E-Commerce et Mobilité",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-280 PSE 25-27 2-12 La Supervision des Réseaux Enjeux, Protocoles et Solutions Modernes",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-299 PSE 25-27 3-0 Les fonctions du noyau - La gestion de la mémoire",
+   "ajout": "2026-09-19",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-300 PSE 25-27 3-1 La gestion de la mémoire sous Linux",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-310 PSE 25-27 3-2 Architecture d'Automatisation Linux - Du Script au Modèle Déclaratif",
+   "ajout": "2026-09-19",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-320 PSE 25-27 3-3 Guide d'Installation et Fondamentaux du Système Linux Debian",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-330 PSE 25-27 3-4 Manipulation de données sous Linux - AWK, SED et Filtres",
+   "ajout": "2026-09-19",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-340 PSE 25-27 3-5 Guide des éditeurs de texte sous Linux - ed et vi",
+   "ajout": "2026-09-19",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-350 PSE 25-27 3-6 Linux - Maîtriser les Expressions Régulières et la Manipulation de Données",
+   "ajout": "2026-09-19",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-360 PSE 25-27 4-1 Fondamentaux réseaux - Typologie et transport des données",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-370 PSE 25-27 4-2 Fondamentaux réseaux - Supports de transmission",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-380 PSE 25-27 4-3 Fondamentaux réseaux - Équipements d'interconnexion",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-390 PSE 25-27 4-4 Fondamentaux réseaux - Aspects normatifs",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-400 PSE 25-27 4-5 Réseau Linux - TCP-IP",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-410 PSE 25-27 4-6 Réseau Linux - Adressage IPv4 et IPv6",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-420 PSE 25-27 4-7 Réseau Linux - Protocoles DHCP et DNS",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-430 PSE 25-27 4-8 Réseau Linux - SSH et NTP",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-440 PSE 25-27 4-9 Windows Server - Comprendre le fonctionnement réseau",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-450 PSE 25-27 4-10 Windows Server - Principes de gestion réseau",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-460 PSE 25-27 4-11 Windows Server - DHCP",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-470 PSE 25-27 4-12 Windows Server - Services web",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-480 PSE 25-27 4-13 Windows Server 2016 - Systèmes de fichiers et pannes",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-490 PSE 25-27 4-14 Windows Server 2016 - La base de registre",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-500 PSE 25-27 4-15 Windows Server 2016 - Utilisation des RDS",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-510 PSE 25-27 4-16 Linux - Droits et permissions des fichiers",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-520 PSE 25-27 4-17 Linux - Accès et privilèges",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-530 PSE 25-27 4-18 Linux - Introduction aux entrées-sorties",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-540 PSE 25-27 4-19 Linux - Généralités sur la gestion des entrées-sorties",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-550 PSE 25-27 4-20 Windows Server - Gérer les périphériques",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-560 PSE 25-27 4-21 Linux - Serveur web Apache",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-570 PSE 25-27 4-22 Linux - Partage de fichiers Samba",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-580 PSE 25-27 4-23 La Sécurité sous Linux - Homologation, Durcissement et Maintien en Conditions de Sécurité",
+   "ajout": "2026-09-18",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "06-590 PSE 25-27 5-1 Active Directory - Les fondements d'AD DS",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-600 PSE 25-27 5-2 Active Directory - Synthèse des fondements d'AD DS",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-610 PSE 25-27 5-3 Active Directory - Promotion d'un contrôleur de domaine",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-620 PSE 25-27 5-4 Active Directory - Réplication intrasite et intersites",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-630 PSE 25-27 5-5 Active Directory - Authentification (Kerberos, NTLM, LDAP, MFA)",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-640 PSE 25-27 5-6 Active Directory - Kerberos",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-650 PSE 25-27 5-7 Active Directory - Services réseau (DNS, DHCP, NPS, RRAS, W32Time)",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-660 PSE 25-27 5-8 Windows Server - Mécanismes de sécurité",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-670 PSE 25-27 5-9 Windows Server - Administration et optimisation du système",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-680 PSE 25-27 5-10 Bases de données - Introduction aux SGBD relationnels sous Linux",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-690 PSE 25-27 5-11 Bases de données - Le SGBD sous Windows Server (SQL Server)",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-700 PSE 25-27 5-12 Big Data - Définition, enjeux et révolution des données",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-710 PSE 25-27 5-13 Sécurité des systèmes d'information - Menaces, protections et politique",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-720 PSE 25-27 5-14 Linux - La sécurité sous Debian 13 (partie 1)",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-730 PSE 25-27 5-15 Linux - La sécurité sous Debian 13 (partie 2), vulnérabilités critiques 2026",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-740 PSE 25-27 5-16 Linux - La sécurité sous Debian 13, questions de révision",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-750 PSE 25-27 5-17 Linux - Sauvegarde et restauration",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-760 PSE 25-27 5-18 Stockage, archivage et sauvegarde",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-770 PSE 25-27 SP1-1 Méthodologie de l'épreuve 1 de l'examen PSE-TRAD",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-780 PSE 25-27 SP1-2 Présentation de la préparation et de l'épreuve 2",
+   "ajout": "2026-09-30",
+   "maj": "2026-09-30"
+  },
+  {
+   "m": "06-790 PSE 25-27 SP1-3 Méthodologie de l'épreuve 2 (système Linux)",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-800 PSE 25-27 SP1-4 Architecture technique",
+   "ajout": "2026-09-30",
+   "maj": "2026-09-30"
+  },
+  {
+   "m": "06-810 PSE 25-27 SP1-5 Linux - Le système de gestion de fichiers",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-820 PSE 25-27 SP1-6 Linux - Les processus",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-830 PSE 25-27 SP1-7 Linux - Arrêt, démarrage et automatisation",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-840 PSE 25-27 SP1-8 Linux - L'automatisation",
+   "ajout": "2026-09-30",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "06-842 PSE 25-27 SP1-9 Windows Server - Architecture du système d'exploitation",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-844 PSE 25-27 SP1-10 Windows Server - Mémoire, processus, tâches et périphériques",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-846 PSE 25-27 SP1-11 Windows Server - Système de fichiers NTFS et données",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-850 PSE 25-27 SP2-1 Linux - La communication entre processus (IPC)",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-860 PSE 25-27 SP2-2 Linux - La gestion de la mémoire",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-870 PSE 25-27 SP2-3 Linux - Analyse et optimisation des performances",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-880 PSE 25-27 SP2-4 Cas pratique épreuve 1 - Big Data",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-890 PSE 25-27 SP2-5 Cas pratique épreuve 1 - La dette technique",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-900 PSE 25-27 SP2-6 Cas pratique épreuve 1 - Intelligence artificielle et supervision",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-910 PSE 25-27 SP2-7 Cas pratique épreuve 1 - PCA et PRA",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-920 PSE 25-27 SP2-8 Windows Server - Administrer sans Active Directory (groupe de travail)",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-930 PSE 25-27 SP2-9 Windows Server - Fonctionnement du réseau",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "06-940 PSE 25-27 SP2-10 Windows Server - Optimiser les performances",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "07-10 L'Essentiel des Commandes Linux",
+   "ajout": "2026-09-05",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "07-20 L'Architecte Réseau - Guide des Protocoles et de l'Infrastructure Moderne",
+   "ajout": "2026-09-19",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "07-21 Maîtrise d'OSPF - Théorie, Mécanique et Bonnes Pratiques",
+   "ajout": "2026-09-19",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "07-30 HPE Comware - Configuration d'un commutateur à l'état de l'art",
+   "ajout": "2026-10-02",
+   "maj": "2026-10-02"
+  },
+  {
+   "m": "07-40 Debian 13 - Nouveautés de Trixie",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-41 Debian 13 - Installation, matériel et préparation",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-42 Debian 13 - Installation, supports et démarrage de l'installateur",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-43 Debian 13 - Installation, utiliser l'installateur Debian",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-44 Debian 13 - Installation, premier démarrage et suites",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-45 Debian 13 - Installation automatisée par préconfiguration (preseed)",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-46 Debian 13 - Partitionnement et informations diverses",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-50 Référence Debian - Console, shell et système de fichiers",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-51 Référence Debian - Environnement de travail, commandes et traitement de texte",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-52 Référence Debian - Gestion des paquets, APT et opérations de base",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-53 Référence Debian - Gestion des paquets, opérations avancées et dépannage",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-54 Référence Debian - Initialisation du système (systemd)",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-55 Référence Debian - Authentification et contrôle d'accès",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-56 Référence Debian - Configuration du réseau",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-57 Référence Debian - Applications réseau",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-58 Référence Debian - Astuces du système, console, vim, journaux et processus",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-59 Référence Debian - Astuces du système, maintenance, stockage, noyau et virtualisation",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-60 Référence Debian - Gestion des données, archives, sauvegarde et chiffrement",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-61 Référence Debian - Conversion de données",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-62 Référence Debian - Programmation et scripts shell",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-63 Debian 13 - Mise à niveau depuis Debian 12",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-64 Debian 13 - Problèmes connus et points d'attention",
+   "ajout": "2026-11-03",
+   "maj": "2026-11-03"
+  },
+  {
+   "m": "07-70 Agent Skills - procédures d'agent pour l'administration Linux, efficacité et sécurité (2026)",
+   "ajout": "2026-12-07",
+   "maj": "2026-12-07"
+  }
+ ]
+}
